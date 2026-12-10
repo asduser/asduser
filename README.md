@@ -1,4 +1,4 @@
-<h3 align="center">Hi there 👋, I'm Volodymyr</h1>
+<h3 align="center">Hi there 👋</h1>
 <h4 align="center">I passionate about network programming and blazingly fast executable code.
 
 I believe that truly useful and high-performance software may be created only due to deep understanding the main problem.</h3>
