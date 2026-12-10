@@ -5,7 +5,7 @@ I believe that truly useful and high-performance software may be created only du
 
 - 🌱 I’m currently learning **Rust**
 
-- 💬 Ask me about **software development process**
+- 💬 Glad to discuss about **software development**
 
 <h4 align="center">
   Let's Connect and have a Chat!💬
