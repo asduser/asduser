@@ -3,7 +3,7 @@
 
 I believe that truly useful and high-performance software may be created only due to deep understanding the main problem.</h3>
 
-- 🌱 I’m currently focusing in **Rust**
+- 🌱 I’m currently focused in **Rust**
 
 - 💬 Glad to discuss about **software development**
 
