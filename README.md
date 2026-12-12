@@ -3,9 +3,9 @@
 
 I believe that truly useful and high-performance software may be created only due to deep understanding the main problem.</h3>
 
-- 🌱 I’m currently focused in **Rust**
+- 🌱 I’m currently focused in **Rust**.
 
-- 💬 Glad to discuss about **software development**
+- 💬 Glad to discuss about **software development**.
 
 <h4 align="center">
   Let's Connect and have a Chat!💬
