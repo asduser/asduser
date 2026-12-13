@@ -7,6 +7,12 @@ I believe that truly useful and high-performance software may be created only du
 
 - 💬 Glad to discuss about **software development**.
 
+<hr/>
+
+<h3>Publications 📚</h3>
+
+- [AngularJS Recipes](https://github.com/asduser/angularjs-recipes): a practical guide to writing clean, maintainable AngularJS (1.x) applications.
+
 <h4 align="center">
   Let's Connect and have a Chat! 💬
 </h1>
