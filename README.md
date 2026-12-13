@@ -9,7 +9,7 @@ I believe that truly useful and high-performance software may be created only du
 
 <hr/>
 
-<h3>Articles 📚</h3>
+<h3>Publications 📚</h3>
 
 - [AngularJS Recipes](https://github.com/asduser/angularjs-recipes): a practical guide to writing clean, maintainable AngularJS (1.x) applications.
 
