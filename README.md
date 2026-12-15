@@ -5,7 +5,7 @@ I believe that truly useful and high-performance software may be created only du
 
 - 🌱 I’m currently focused in **Rust**
 
-- 💬 Glad to discuss about **software development**.
+- 💬 Glad to discuss about **software development**
 
 <hr/>
 
