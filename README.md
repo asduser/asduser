@@ -10,7 +10,7 @@ I believe that truly useful and high-performance software may be created only du
 <hr/>
 
 <h4 align="center">
-  Let's Connect and have a Chat! 💬
+  Let's Connect and have a Chat 💬
 </h1>
 <p align="center">
 <a href="https://www.linkedin.com/in/devthor/">
